@@ -1,0 +1,7 @@
+APP_NAME = "SmartTimetable AI"
+APP_VERSION = "1.0.0"
+
+MAX_PERIODS_PER_DAY = 6
+WORKING_DAYS = 5
+
+DEFAULT_FREE_SLOT = "Free"
